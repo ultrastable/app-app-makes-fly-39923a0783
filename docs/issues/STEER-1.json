@@ -1,0 +1,12 @@
+{
+  "id": "STEER-1",
+  "title": "STEER-1: Make it work",
+  "body": "**Owner:** product-manager\n**Trigger:** the owner asked for this at ultrastable.io/s/39923a0783/change on 2026-12-06T04:22:41.101Z\n**Done check:** the live app does what was asked\n**Status:** open\n\nIn the owner's words:\n\n> Make it work\n\nsize: S\n\n**Closing probe:** GET the live app and confirm the change; then set Status to closed in this file.\n",
+  "labels": [
+    "p1",
+    "agent-ready",
+    "owner-asked"
+  ],
+  "milestone": "Now",
+  "workstream": "Owner requests"
+}
