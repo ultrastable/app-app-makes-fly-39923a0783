@@ -1,0 +1,12 @@
+[
+  {
+    "id": "CASE-ENTITY",
+    "what": "Choose and register the owning entity and assign the IP to it",
+    "why_gated": "a legal act with the owner's identity and money",
+    "default_in_effect": "projects run in the owner's own name; entity-only programmes stay deferred",
+    "prepared_by_fleet": "routes for BC-3 are in org/bootstrap-cases.json",
+    "closing_probe": "entity name set in LICENSE and applicant.json",
+    "say": "Choose the legal owner of your work (you or a company you set up)",
+    "say_default": "your work stays in your own name and programmes that need a company wait"
+  }
+]

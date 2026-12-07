@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
 authors:
-  - name: "Ultrastable"
-title: "Ultrastable seed"
-abstract: "The code-only kernel a new autonomous system starts from: bootstrapper, tick Worker, roles, agent instructions and the loops that take it to criticality. A copy of seed/ in the Ultrastable platform."
-repository-code: "https://github.com/ultrastable/seed"
-license-url: "https://github.com/ultrastable/seed/blob/main/LICENSE"
+  - name: "Rowan Brad Quni-Gudzinas"
+title: "An app that makes me"
+abstract: "An app that makes me fly. an app or website people use"
+repository-code: "https://github.com/ultrastable/app-app-makes-fly-39923a0783"
+license-url: "https://github.com/ultrastable/app-app-makes-fly-39923a0783/blob/main/LICENSE"

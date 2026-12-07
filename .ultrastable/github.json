@@ -1,11 +1,11 @@
 {
- "repo": "ultrastable/seed",
- "description": "The code-only kernel a new autonomous system starts from: bootstrapper, tick Worker, roles, agent instructions and the loops that take it to criticality. A copy of seed/ in the Ultrastable platform.",
+ "repo": "ultrastable/app-app-makes-fly-39923a0783",
+ "description": "An app that makes me fly. an app or website people use",
  "homepage": "",
  "topics": [
   "autonomous-agents",
+  "built-on-ultrastable",
   "cloudflare-workers",
-  "template",
   "ultrastable"
  ],
  "settings": {
@@ -17,6 +17,6 @@
   "allow_update_branch": true,
   "delete_branch_on_merge": true,
   "private": false,
-  "is_template": true
+  "is_template": false
  }
 }
