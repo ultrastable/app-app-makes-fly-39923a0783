@@ -3,7 +3,7 @@
 INSERT OR IGNORE INTO org (key, value) VALUES ('name', 'An app that makes me');
 INSERT OR IGNORE INTO org (key, value) VALUES ('slug', 'app-app-makes-fly-39923a0783');
 INSERT OR IGNORE INTO org (key, value) VALUES ('seed_version', '0.1.0');
-INSERT OR IGNORE INTO org (key, value) VALUES ('booted_at', '2026-12-07T17:12:45+00:00');
+INSERT OR IGNORE INTO org (key, value) VALUES ('booted_at', '2026-12-08T16:52:23+00:00');
 INSERT OR IGNORE INTO roles (id, role, project, tick_every, model) VALUES ('portfolio-manager-1', 'portfolio-manager', NULL, 6, 'claude-haiku-5-5');
 INSERT OR IGNORE INTO roles (id, role, project, tick_every, model) VALUES ('project-manager-1', 'project-manager', 'OUT-1', 1, 'claude-haiku-5-5');
 INSERT OR IGNORE INTO roles (id, role, project, tick_every, model) VALUES ('project-manager-2', 'project-manager', 'OUT-2', 1, 'claude-haiku-5-5');
