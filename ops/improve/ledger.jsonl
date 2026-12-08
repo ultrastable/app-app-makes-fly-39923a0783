@@ -1,0 +1,11 @@
+{"at": "2026-12-08T18:50:13.034376+00:00", "event": "filed", "id": "Q-IMPROVE-plus-improve-bank", "metric": "external_referrals_7d", "baseline": 0.0, "better": "up"}
+{"at": "2026-12-08T18:50:13.034376+00:00", "event": "filed", "id": "Q-IMPROVE-fe-a11y", "metric": "uiux:findings_total", "baseline": 0.0, "better": "down"}
+{"at": "2026-12-08T18:50:13.034376+00:00", "event": "filed", "id": "Q-IMPROVE-be-health-timing", "metric": "external_referrals_7d", "baseline": 0.0, "better": "up"}
+{"at": "2026-12-08T18:50:13.034376+00:00", "event": "filed", "id": "Q-IMPROVE-STALL-portfolio", "metric": null, "baseline": null, "better": "up"}
+{"at": "2026-12-08T18:50:13.034376+00:00", "event": "filed", "id": "Q-IMPROVE-STALL-program", "metric": null, "baseline": null, "better": "up"}
+{"at": "2026-12-08T18:50:13.034376+00:00", "event": "filed", "id": "Q-IMPROVE-STALL-project", "metric": null, "baseline": null, "better": "up"}
+{"at": "2026-12-08T18:50:13.034376+00:00", "event": "filed", "id": "Q-IMPROVE-SIGNAL-reach", "metric": null, "baseline": null, "better": "up"}
+{"at": "2026-12-08T18:50:13.034376+00:00", "event": "filed", "id": "Q-IMPROVE-SIGNAL-uiux", "metric": null, "baseline": null, "better": "up"}
+{"at": "2026-12-08T18:50:13.034376+00:00", "event": "filed", "id": "Q-IMPROVE-SIGNAL-platform-sync", "metric": null, "baseline": null, "better": "up"}
+{"at": "2026-12-08T18:50:13.034376+00:00", "event": "filed", "id": "Q-IMPROVE-MARKET", "metric": null, "baseline": null, "better": "up"}
+{"at": "2026-12-08T18:50:13.034376+00:00", "event": "filed", "id": "Q-IMPROVE-reach-feed", "metric": "external_referrals_7d", "baseline": 0.0, "better": "up"}

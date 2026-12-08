@@ -1,0 +1,74 @@
+{
+  "at": "2026-12-08T18:50:13.034376+00:00",
+  "signals": [
+    {
+      "id": "reach",
+      "path": "ops/reach/metrics.jsonl",
+      "state": "missing",
+      "value": null,
+      "age_h": null
+    },
+    {
+      "id": "uiux",
+      "path": "ops/uiux/status.json",
+      "state": "missing",
+      "value": null,
+      "age_h": null
+    },
+    {
+      "id": "market",
+      "path": "ops/rnd/log.jsonl",
+      "state": "missing",
+      "value": null,
+      "age_h": null
+    },
+    {
+      "id": "platform-sync",
+      "path": "ops/platform-sync.json",
+      "state": "missing",
+      "value": null,
+      "age_h": null
+    }
+  ],
+  "tiers": [
+    {
+      "id": "portfolio",
+      "window_days": 14,
+      "merges": 0,
+      "alive": false
+    },
+    {
+      "id": "program",
+      "window_days": 7,
+      "merges": 0,
+      "alive": false
+    },
+    {
+      "id": "project",
+      "window_days": 3,
+      "merges": 0,
+      "alive": false
+    },
+    {
+      "id": "product",
+      "window_days": 7,
+      "merges": 2,
+      "alive": true
+    }
+  ],
+  "open": 0,
+  "filed": [
+    "Q-IMPROVE-plus-improve-bank",
+    "Q-IMPROVE-fe-a11y",
+    "Q-IMPROVE-be-health-timing",
+    "Q-IMPROVE-STALL-portfolio",
+    "Q-IMPROVE-STALL-program",
+    "Q-IMPROVE-STALL-project",
+    "Q-IMPROVE-SIGNAL-reach",
+    "Q-IMPROVE-SIGNAL-uiux",
+    "Q-IMPROVE-SIGNAL-platform-sync",
+    "Q-IMPROVE-MARKET",
+    "Q-IMPROVE-reach-feed"
+  ],
+  "settle": []
+}
