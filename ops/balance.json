@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T20:58:37Z",
+ "at": "2026-12-11T22:04:29Z",
  "windows": {
   "day": {
    "days": 1,
@@ -25,11 +25,11 @@
   "within": 2,
   "breached": 1,
   "compliance": 0.667,
-  "oldest_days": 4.3,
+  "oldest_days": 5.3,
   "worst": [
    {
     "id": "Q-BALANCE-flow",
-    "age_days": 3.2,
+    "age_days": 4.2,
     "sla_days": 2
    }
   ]
@@ -83,6 +83,17 @@
   },
   {
    "at": "2026-12-10T20:58:37Z",
+   "day_in": 0,
+   "day_out": 0,
+   "week_in": 3,
+   "week_out": 0,
+   "week_balance": -3,
+   "open": 3,
+   "sla": 0.667,
+   "tipped": true
+  },
+  {
+   "at": "2026-12-11T22:04:29Z",
    "day_in": 0,
    "day_out": 0,
    "week_in": 3,
