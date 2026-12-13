@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T20:50:18Z",
+ "at": "2026-12-13T20:00:34Z",
  "windows": {
   "day": {
    "days": 1,
@@ -12,24 +12,34 @@
   },
   "week": {
    "days": 7,
-   "filed": 3,
+   "filed": 1,
    "superseded": 0,
-   "net_inflow": 3,
+   "net_inflow": 1,
    "closed": 0,
-   "balance": -3,
+   "balance": -1,
    "ok": false
   }
  },
  "open": 3,
  "sla": {
-  "within": 2,
-  "breached": 1,
-  "compliance": 0.667,
-  "oldest_days": 6.3,
+  "within": 0,
+  "breached": 3,
+  "compliance": 0.0,
+  "oldest_days": 7.2,
   "worst": [
    {
+    "id": "STEER-1",
+    "age_days": 7.2,
+    "sla_days": 7
+   },
+   {
+    "id": "STEER-2",
+    "age_days": 7.2,
+    "sla_days": 7
+   },
+   {
     "id": "Q-BALANCE-flow",
-    "age_days": 5.2,
+    "age_days": 6.1,
     "sla_days": 2
    }
   ]
@@ -112,6 +122,17 @@
    "week_balance": -3,
    "open": 3,
    "sla": 0.667,
+   "tipped": true
+  },
+  {
+   "at": "2026-12-13T20:00:34Z",
+   "day_in": 0,
+   "day_out": 0,
+   "week_in": 1,
+   "week_out": 0,
+   "week_balance": -1,
+   "open": 3,
+   "sla": 0.0,
    "tipped": true
   }
  ]
