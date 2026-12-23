@@ -1,51 +1,51 @@
 {
- "at": "2026-12-22T12:49:06Z",
+ "at": "2026-12-23T12:28:03Z",
  "drills": {
   "ai-quota": {
    "capacity": 0.6,
-   "evidence": "\u2139 duration_ms 127.965544",
+   "evidence": "\u2139 duration_ms 128.880244",
    "exercised": true,
    "mode": "recovers",
    "recover": true
   },
   "cost-spike": {
    "capacity": 0.6,
-   "evidence": "\u2139 duration_ms 49.342319",
+   "evidence": "\u2139 duration_ms 48.008442",
    "exercised": true,
    "mode": "recovers",
    "recover": true
   },
   "host-outage": {
    "capacity": 0.6,
-   "evidence": "\u2139 duration_ms 106.769631",
+   "evidence": "\u2139 duration_ms 110.877819",
    "exercised": true,
    "mode": "recovers",
    "recover": true
   },
   "merge-conflict": {
    "capacity": 0.6,
-   "evidence": "\u2139 duration_ms 42.789751",
+   "evidence": "\u2139 duration_ms 42.823379",
    "exercised": true,
    "mode": "recovers",
    "recover": true
   },
   "scheduler-silent": {
    "capacity": 0.6,
-   "evidence": "\u2139 duration_ms 206.341167",
+   "evidence": "\u2139 duration_ms 269.607531",
    "exercised": true,
    "mode": "recovers",
    "recover": true
   },
   "silent-drop": {
    "capacity": 0.6,
-   "evidence": "\u2139 duration_ms 2457.621466",
+   "evidence": "\u2139 duration_ms 2460.763362",
    "exercised": true,
    "mode": "recovers",
    "recover": true
   },
   "stuck-handoff": {
    "capacity": 0.6,
-   "evidence": "\u2139 duration_ms 194.295767",
+   "evidence": "\u2139 duration_ms 197.745828",
    "exercised": true,
    "mode": "recovers",
    "recover": true
