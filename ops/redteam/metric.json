@@ -1,0 +1,6 @@
+{
+ "redteam_found_30d": 0,
+ "owner_found_30d": 0,
+ "redteam_share": null,
+ "target": "owner_found_30d == 0"
+}
