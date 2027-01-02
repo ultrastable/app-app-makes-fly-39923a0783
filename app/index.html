@@ -1,1 +1,162 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Your new site</title><style>:root{color-scheme:light dark;--bg:#f6f1e7;--sf:#fffdf8;--sf2:#efe8d9;--ink:#14120f;--ink2:#5b574f;--line:#ddd5c5;--ac:#b83800;--on:#fff;--soft:#fde6d9;--good:#0a7a3d;--bad:#b3261e}@media(prefers-color-scheme:dark){:root{--bg:#0b1a15;--sf:#12342a;--sf2:#0f2b22;--ink:#f6f1e7;--ink2:#c9d4cc;--line:#1f4a3c;--ac:#ff7f4d;--on:#0b1a15;--soft:#1b3d31;--good:#4cc38a;--bad:#ff8a80}}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'IBM Plex Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif}a{color:var(--ac)}h1{font-family:Fraunces,Georgia,serif;font-size:28px;line-height:1.2;margin:0 0 8px}h2{font-size:20px;margin:28px 0 8px}h3{margin:0;font-size:17px}p{margin:0 0 12px}.top{position:sticky;top:0;background:var(--sf);border-bottom:1px solid var(--line);z-index:5}.top-in{max-width:960px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;gap:8px;min-height:60px}.brand{font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;margin-right:auto}.main{max-width:960px;margin:0 auto;padding:20px 16px 64px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:10px 18px;border-radius:6px;border:1px solid var(--line);background:var(--sf);color:var(--ink);font:600 16px system-ui;text-decoration:none}.btn-primary{background:var(--ac);border-color:var(--ac);color:var(--on)}.btn-quiet{border-color:transparent;background:transparent;color:var(--ac)}.skip-link{position:absolute;left:-9999px}.skip-link:focus{left:16px;top:8px;background:var(--sf);padding:8px}:focus-visible{outline:3px solid var(--ac);outline-offset:2px}.card{background:var(--sf);border:1px solid var(--line);border-radius:8px;padding:16px;margin:0 0 12px}.meta,small{color:var(--ink2);font-size:14px}.head p{color:var(--ink2)}@media(max-width:640px){.hide-sm{display:none!important}h1{font-size:24px}}*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,sans-serif;background:var(--bg);color:var(--ink)}main{max-width:720px;margin:0 auto;padding:24px 16px}.card{background:var(--sf);border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0}textarea{width:100%;min-height:140px;font:inherit;padding:10px}button{min-height:44px;padding:0 18px;font:inherit;border-radius:8px;border:0;background:var(--ac);color:var(--on)}</style><meta name="description" content="Your new site This is the first draft of this site. It is being built out by itself. Notes Anything you want to keep here Save Nothing saved yet."><meta property="og:title" content="Your new site"><meta property="og:type" content="website"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)"></head><body><main><h1>Your new site</h1><p>This is the first draft of this site. It is being built out by itself.</p><div class="card"><h2>Notes</h2><label for="n">Anything you want to keep here</label><textarea id="n"></textarea><p><button id="s" type="button">Save</button> <span id="m">Nothing saved yet.</span></p></div></main><script>var mem='';function g(){try{return localStorage.getItem('notes')||''}catch(e){return mem}}function p(v){try{localStorage.setItem('notes',v)}catch(e){mem=v}}var n=document.getElementById('n');n.value=g();document.getElementById('s').addEventListener('click',function(){p(n.value);document.getElementById('m').textContent='Saved.'});</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soar into the Sky</title>
+    <style>
+        *{box-sizing:border-box}
+        body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Oxygen-Sans,Ubuntu,Cantarell,"Helvetica Neue",sans-serif;background:#f9f9f9;color:#333;margin:0;padding:0;display:flex;justify-content:center;align-items:center;height:100vh}
+        .container{max-width:720px;width:100%;padding:4px}
+        h1{margin:0 0 16px;font-size:24px;line-height:1.2}
+        p{margin:0 0 16px;font-size:16px;line-height:1.5}
+        .card{background:#fff;border-radius:16px;box-shadow:0 4px 8px rgba(0,0,0,0.1);margin-bottom:16px;padding:16px}
+        .form-group{margin-bottom:16px}
+        label{display:block;margin-bottom:4px;font-weight:bold}
+        input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:16px;resize:none}
+        button{background:#ff8c00;color:#fff;padding:0 16px;height:48px;border:none;border-radius:16px;cursor:pointer;transition:background 0.3s}
+        button:hover,button:focus-visible{background:#e67e00}
+        button:disabled{background:#ccc;cursor:not-allowed}
+        .empty-state{color:#999;text-align:center}
+        .list-item{border-bottom:1px solid #eee;padding:8px 0;display:flex;justify-content:space-between;align-items:center}
+        .list-item:last-child{border-bottom:none}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Soar into the Sky</h1>
+        <p>Join our community of adventurers and plan your next flight!</p>
+        <div class="card">
+            <h2>Sign Up for Our Newsletter</h2>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required value="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required value="john.doe@example.com">
+                </div>
+                <button type="submit">Sign Up</button>
+            </form>
+            <div id="signupStatus" class="empty-state">Be the first to know about new adventures!</div>
+        </div>
+        <div class="card">
+            <h2>Upcoming Flights</h2>
+            <ul id="flightList">
+                <li class="list-item"><span>Date: March 15, 2024</span><span>Location: Miami</span></li>
+                <li class="list-item"><span>Date: April 20, 2024</span><span>Location: New York</span></li>
+            </ul>
+        </div>
+        <div class="card">
+            <h2>Community Messages</h2>
+            <form id="messageForm">
+                <div class="form-group">
+                    <label for="message">Share Your Adventure</label>
+                    <textarea id="message" name="message" rows="3" required placeholder="Write your message here..."></textarea>
+                </div>
+                <button type="submit">Post Message</button>
+            </form>
+            <div id="messages" class="empty-state">No messages yet. Be the first to share!</div>
+        </div>
+        <p style="text-align:center;color:#999">For scheduled flights and more, get the full Ultrastable build.</p>
+    </div>
+    <script>
+        const signupForm = document.getElementById('signupForm');
+        const signupStatus = document.getElementById('signupStatus');
+        const flightList = document.getElementById('flightList');
+        const messageForm = document.getElementById('messageForm');
+        const messages = document.getElementById('messages');
+
+        let localData = {
+            signups: [],
+            messages: []
+        };
+
+        try {
+            localData = JSON.parse(localStorage.getItem('localData')) || localData;
+        } catch (e) {}
+
+        function saveLocalData() {
+            try {
+                localStorage.setItem('localData', JSON.stringify(localData));
+            } catch (e) {}
+        }
+
+        async function fetchSignups() {
+            try {
+                const signups = await US.list('signups');
+                localData.signups = signups;
+                renderSignups();
+            } catch (e) {
+                renderSignups();
+            }
+        }
+
+        async function addSignup(name, email) {
+            try {
+                const signup = await US.add('signups', { name, email });
+                localData.signups.unshift(signup);
+            } catch (e) {
+                localData.signups.unshift({ id: Date.now(), at: new Date().toISOString(), data: { name, email } });
+            }
+            saveLocalData();
+            renderSignups();
+        }
+
+        function renderSignups() {
+            signupStatus.textContent = 'Thank you for signing up!';
+            setTimeout(() => signupStatus.textContent = '', 3000);
+        }
+
+        signupForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            addSignup(name, email);
+            signupForm.reset();
+        });
+
+        async function fetchMessages() {
+            try {
+                const fetchedMessages = await US.list('messages');
+                localData.messages = fetchedMessages;
+                renderMessages();
+            } catch (e) {
+                renderMessages();
+            }
+        }
+
+        async function addMessage(text) {
+            try {
+                const message = await US.add('messages', { text });
+                localData.messages.unshift(message);
+            } catch (e) {
+                localData.messages.unshift({ id: Date.now(), at: new Date().toISOString(), data: { text } });
+            }
+            saveLocalData();
+            renderMessages();
+        }
+
+        function renderMessages() {
+            messages.innerHTML = localData.messages.length ? '' : '<div class="empty-state">No messages yet. Be the first to share!</div>';
+            localData.messages.forEach(({ data: { text } }) => {
+                const li = document.createElement('li');
+                li.className = 'list-item';
+                li.textContent = text;
+                messages.appendChild(li);
+            });
+        }
+
+        messageForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const text = document.getElementById('message').value;
+            addMessage(text);
+            messageForm.reset();
+        });
+
+        fetchSignups();
+        fetchMessages();
+    </script>
+</body>
+</html>
